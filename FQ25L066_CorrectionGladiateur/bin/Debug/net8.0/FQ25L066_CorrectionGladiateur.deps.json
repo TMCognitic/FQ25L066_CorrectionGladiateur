@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "FQ25L066_CorrectionGladiateur/1.0.0": {
+        "runtime": {
+          "FQ25L066_CorrectionGladiateur.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "FQ25L066_CorrectionGladiateur/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

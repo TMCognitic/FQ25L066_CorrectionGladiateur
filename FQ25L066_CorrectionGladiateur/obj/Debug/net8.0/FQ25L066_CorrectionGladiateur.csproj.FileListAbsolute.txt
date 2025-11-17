@@ -1,0 +1,14 @@
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\bin\Debug\net8.0\FQ25L066_CorrectionGladiateur.exe
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\bin\Debug\net8.0\FQ25L066_CorrectionGladiateur.deps.json
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\bin\Debug\net8.0\FQ25L066_CorrectionGladiateur.runtimeconfig.json
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\bin\Debug\net8.0\FQ25L066_CorrectionGladiateur.dll
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\bin\Debug\net8.0\FQ25L066_CorrectionGladiateur.pdb
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.AssemblyInfoInputs.cache
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.AssemblyInfo.cs
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.csproj.CoreCompileInputs.cache
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.dll
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\refint\FQ25L066_CorrectionGladiateur.dll
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.pdb
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\FQ25L066_CorrectionGladiateur.genruntimeconfig.cache
+C:\Users\Briar\source\ToDelete\FQ25L066_CorrectionGladiateur\FQ25L066_CorrectionGladiateur\obj\Debug\net8.0\ref\FQ25L066_CorrectionGladiateur.dll
